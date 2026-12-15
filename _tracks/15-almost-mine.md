@@ -30,10 +30,13 @@ When no one else can see my tears
 And I can't shake the memories, 
 So I'm out of my mind 
 
-[chorus] 
+[Bridge] 
 We almost had everything 
 We could have had it all 
 With your hand in mine 
+But I kept it all from you
+
+[Chorus]
 Oh, oh, oh
 You were almost mine 
 But I held the words too long
@@ -54,11 +57,13 @@ When my heart just won’t let it go
 And the truth feels heavy on my tongue
 But I don’t say anything at all ...
 
-[Chorus]
+[Bridge]
 We were almost something honest 
 We were almost something true
 You were almost worth the risk
 But I kept it all from you
+
+[Chorus]
 Oh, oh, oh
 You were almost mine 
 But I held the words too long
