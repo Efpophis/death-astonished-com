@@ -38,7 +38,7 @@ With every turn we're hand in hand
 Life's an adventure on this road so grand
 In Daddy's truck we understand
 
-[Chorus] x 2
+[Chorus]
 We're goin' for a ride in Daddy's truck
 Don't know where we're goin' don't give a care
 Road ahead is open clear as day
@@ -55,10 +55,18 @@ From the city lights to the country view
 Every moment feels so true
 
 [Hook]
+No need to hurry no need to plan
+With every turn we're hand in hand
+Life's an adventure on this road so grand
+In Daddy's truck we understand
 
-[Chorus] x 2
+[Chorus]
+We're goin' for a ride in Daddy's truck
+Don't know where we're goin' don't give a care
+Road ahead is open clear as day
+In Daddy's truck we'll find our way
 
-[Outro] x 3
+[Outro]
 We're goin' for a ride in Daddy's truck
 Don't know where we're goin' don't give a care
 Road ahead is open clear as day
