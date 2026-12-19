@@ -16,10 +16,10 @@ listen_links:
 download_links:
   - label: "Download MP3"
     comment: "[Recommended] Most compatible."
-    url: https://mega.nz/file/UUIgBYrB#r6OXQYMEBuEUvBksZyBwaGdMDzC4k5XAuDGWxB2jRiA
+    url: https://mega.nz/file/4AAGyQ7C#SJc7zeY6kvI58yAViXeHC-d1Pw_v1FtW3JwRrXICNAw
   - label: "Download FLAC"
     comment: "Lossless for audiophiles."
-    url: https://mega.nz/file/4Vol2byL#6cxIkADWsgE4xaXVNrgz19L_5ZdzLaWGnnaduOQlKxs
+    url: https://mega.nz/file/UJB1TIIC#3VVlt6Iz4TbSy520-h_fpKNIlf6RUBmpmmJNCXwyRxY
 embed_html: |
   <!-- Paste the Audiomack ALBUM embed iframe here -->
   <!-- Example:
